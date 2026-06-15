@@ -1,0 +1,26 @@
+.display {
+  background-color: #f4f4ff;
+  width: 135px;
+  margin-bottom: 10px;
+  padding-right: 3px;
+  text-align: right;
+}
+
+.buttons {
+  width: 30px;
+  height: 30px;
+  margin-bottom: 5px;
+  border: none;
+  border-radius: 5px;
+}
+
+.largebutton {
+  width: 65px;
+  height: 30px;
+  border: none;
+  border-radius: 5px;
+}
+
+button {
+  background-color: #eaf4ff;
+}
